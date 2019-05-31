@@ -11,7 +11,3 @@ The Pilon bash code resides in the pilon_scaffold6.sh file in the 'Code' section
 
 The following is the command for running Pilon on the draft genome assembly being targeted:
 _pilon --genome /home/yuvarani/genomeanalysis/pacbio/pacbio_results/pacbio_assembly_scaffold6_190423/pacbio_assembly_scaffold6_190423.contigs.fasta --bam /home/yuvarani/genomeanalysis/analysis/bwa_pacill_assembly_scaf6.sorted.bam --output pilon_improved_scaffold6 --outdir /home/yuvarani/genomeanalysis/analysis --diploid --threads 4_
-
-
-
-
