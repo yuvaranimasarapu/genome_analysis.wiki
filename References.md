@@ -1,0 +1,1 @@
+[2] Mahmoud M, Zywicki M, Twardowski T, Karlowski WM. 2019. Efficiency of PacBio long read correction by 2nd generation Illumina sequencing. Genomics 111:43-39 doi: https://doi.org/10.1016/j.ygeno.2017.12.011
