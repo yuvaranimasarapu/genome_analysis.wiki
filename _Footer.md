@@ -1,6 +1,6 @@
 # **The draft genome of tropical fruit durian ( Durio zibethinus )**
 
-This is part of the lab project for course Genome Analysis and is based on the paper the summary of which is below, as per the Lab Manual:
+This is part of the lab project for course Genome Analysis (1MB462) and is based on the paper the summary of which is below, as per the Lab Manual:
  
 _"Durian ( Durio zibethinus ) is a Southeast Asian tropical plant famous for the sulfury and_
 _onion-like odor of its fruits. This species is of major economic value, especially in China._
