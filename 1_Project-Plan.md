@@ -4,6 +4,9 @@ Extra analysis includes creating phylogeny tree of durian with its closest relat
 
 ### Basic Analysis
 Due to the huge size of the Durian genome which is close to 190 gigabytes, I worked on a smaller version of the same called Scaffold06. 
+
+![](https://github.com/yuvaranimasarapu/genome_analysis/blob/master/Results%20Images/Workflow.jpg)
+
 The below tasks come under basic analysis:
 1. Raw data collection and understanding it.
 2. Pre processing and Quality Controls.
