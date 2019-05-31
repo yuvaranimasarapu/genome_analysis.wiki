@@ -7,7 +7,10 @@ I worked on the untrimmed DNA and trimmed RNAseq data called Scaffold06 of which
 _/home/yuvarani/genomeanalysis/_. 
 I used **PacBio sequencing** to start with my Scaffold06 genome. It is one of the long-read sequencing software techniques that simplifies de novo assembly. It allows direct sequencing of DNA and achieve long sequencing reads with uniform coverage. PacBio does not compromise on throughput and accuracy.
 
-**Illumina sequencing** generates accurate sequence of genomes and makes comparison of DNA possible. Here, I used Illumina to correct PacBio reads since these typically have a low initial quality and need some type of correction with shorter sequences [2]. With Illumina, the per base sequence quality, per base quality scores, per sequence GC content increased from that of PacBio reads making the genome even better to use for further analysis.
+**Figure 1: FastQC report for PacBio reads**
+![](https://github.com/yuvaranimasarapu/genome_analysis/blob/master/Results%20Images/pacbio_result.PNG)
+
+**Illumina sequencing** generates accurate sequence of genomes and makes comparison of DNA possible. Here, I used Illumina to correct PacBio reads since these typically have a low initial quality (Figure 1) and need some type of correction with shorter sequences [2]. With Illumina, the per base sequence quality, per base quality scores, per sequence GC content increased from that of PacBio reads making the genome even better to use for further analysis.
 I checked the quality through FastQC which is basically a tool for Quality control and assessment.
 
 I used **Canu assembler** which specializes in assembling PacBio sequences. It operates in three phases: correction, trimming and assembly. The correction phase includes improving the accuracy of bases in reads, the trimming phase trim reads to the portion that appears to be high-quality sequence, removing suspicious regions and the assembly phase orderr the reads into contigs, generate consensus sequences and create graphs of alternate paths.
