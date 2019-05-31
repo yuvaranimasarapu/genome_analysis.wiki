@@ -8,5 +8,9 @@ I used Canu assembler which specializes in assembling PacBio sequences. It opera
 The input to canu was the Illumina corrected PacBio reads that I gave in FASTQ format.
 The reason why I chose canu assembly is because it auto-detects computational resources and scales itself to fit, using all of the resources available and this made it reasonable for the size of my assembly. 
 
+The shell script that I ran for canu assembly is in the code section of this git with the name '_canu_scaffold6.sh_' and the main command for running command is as below:
+
+_canu -p pacbio_assembly_scaffold6_190423 -d /home/yuvarani/genomeanalysis/pacbio/pacbio_results/pacbio_assembly_scaffold6_190423 genomeSize=30M -pacbio-raw /home/yuvarani/genomeanalysis/pacbio/pacbio_scaffold6_rawdata.fq.gz_
+
 All the results and corresponding screenshots are in the "Results" page.
 
