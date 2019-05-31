@@ -1,3 +1,10 @@
+### Data provided
+1. Untrimmed DNA raw data
+2. Trimmed RNAseq data from 4 tissues of Durian - Aril, Leaf, Stem and Root.
+
+### Pre processing and Quality Controls
+I worked on the untrimmed DNA and trimmed RNAseq data called Scaffold06 of which I created soft links to my home folder
+_/home/yuvarani/genomeanalysis/_. 
 I used **PacBio sequencing** to start with my Scaffold06 genome. It is one of the long-read sequencing software techniques that simplifies de novo assembly. It allows direct sequencing of DNA and achieve long sequencing reads with uniform coverage. PacBio does not compromise on throughput and accuracy.
 
 **Illumina sequencing** generates accurate sequence of genomes and makes comparison of DNA possible. Here, I used Illumina to correct PacBio reads since these typically have a low initial quality and need some type of correction with shorter sequences [2]. With Illumina, the per base sequence quality, per base quality scores, per sequence GC content increased from that of PacBio reads making the genome even better to use for further analysis.
